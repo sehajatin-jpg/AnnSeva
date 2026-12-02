@@ -2,6 +2,7 @@ import React from "react";
 import { FaFacebookF, FaTwitter, FaInstagram, FaLinkedinIn } from "react-icons/fa";
 import { MdLocationOn, MdPhone, MdEmail } from "react-icons/md";
 import "./Footer.css";
+import logo from "../../assets/annseva-logo.png";
 
 const Footer = () => {
   return (
@@ -9,7 +10,7 @@ const Footer = () => {
       <div className="footer-top">
         {/* Left Section - NGO Details */}
         <div className="footer-section about">
-          <img src="/logo.png" alt="AnnSeva Logo" className="footer-logo" />
+          <img src={logo} alt="AnnSeva Logo" className="footer-logo" />
           <p>
             AnnSeva is committed to fighting hunger and ensuring that surplus food reaches those in need. Join us in making a difference!
           </p>

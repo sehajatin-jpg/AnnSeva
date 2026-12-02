@@ -76,7 +76,7 @@ function App() {
             {/* NGO DASHBOARD SECTION */}
           <Route path="/NGODashboard/home" element={<NGODashboardHome/>} />
           <Route path="/NGODashboard/profile" element={<NgoProfile/>}/>
-          <Route path="NGODashboard/hireDeliveryAgents" element={<HireDeliveryAgents/>} />
+          <Route path="/NGODashboard/hireDeliveryAgents" element={<HireDeliveryAgents/>} />
           <Route path="/NGODashboard/hireDeliveryAgents/hired-agents" element={<HiredAgents/>} />
           <Route path="/NGODashboard/donations" element={<NGODonations/>}/>
 
